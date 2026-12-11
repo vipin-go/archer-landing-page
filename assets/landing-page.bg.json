@@ -2,13 +2,8 @@
   "schemaVersion": 2,
   "language": "bg",
   "regionKey": null,
-  "sourceRevision": "73b40d45887bbc018ad6a61bea0a0048af88ca7cacd88139e37bc138f0fc7382",
+  "sourceRevision": "898544537c8ecfa0f43034a2fb6439c56cccfd1fbfad5ca7aa035a0a92cf26b2",
   "landingPage": {
-    "capabilityPreview": {
-      "enabled": true,
-      "commandId": "instagram-campaign",
-      "presentation": "journey"
-    },
     "design": {
       "variant": "cinematic-campaigns",
       "defaultThemeMode": "dark",
@@ -659,15 +654,15 @@
       "disclaimer": "Прогнозите са отделни от измерения ROI. Измерената възвръщаемост изисква приети резултати и съпоставими отчетени разходи.",
       "currency": "EUR",
       "currencyCopy": {
-        "native": "Amounts in {currency}.",
-        "loading": "Checking the local currency. Amounts remain in {currency} until a rate is available.",
-        "unavailable": "A current local exchange rate is unavailable. Amounts remain in {currency}.",
-        "converted": "Amounts converted from {base} to {currency} using the reference rate dated {date}.",
+        "native": "Суми в {currency}.",
+        "loading": "Проверяваме местната валута. Сумите остават в {currency}, докато няма курс.",
+        "unavailable": "Няма актуален местен валутен курс. Сумите остават в {currency}.",
+        "converted": "Суми, конвертирани от {base} в {currency} по референтния курс от {date}.",
         "basis": "Превалутирането не проучва местни разходи. Въведете свои местни разходи и допускания за приноса. Смяната на езика не променя сумите."
       },
       "costCopy": {
         "breakdown": "Как се формира общият разход за AI",
-        "perUnit": "{amount} per work unit (average)",
+        "perUnit": "{amount} средно за работна единица",
         "budgetOnly": "Това е общият ви бюджет. За детайли изберете „Разбивка на разходите“; няма зададено разпределение.",
         "benefitNotice": "Моделирани ползи, не такси. Зачеркнатите суми са очаквани спестени разходи, не отстъпки от сметката за AI.",
         "remainder": "Other included operating costs",
@@ -1122,6 +1117,303 @@
           }
         ]
       }
+    },
+    "platform": {
+      "kicker": "Екип снимки",
+      "heading": "Малки екипи от специалисти. Единна кампания.",
+      "body": "Шестима спътници с камери обясняват всяко предаване. Вие избирате инструментите, одобрявате визията и решавате кога да се публикува.",
+      "narrative": [
+        "Обмислената кампания започва с",
+        "проверка на публични данни,",
+        "преглед на вашия бранд,",
+        "създава одобрени визии,",
+        " оформяне на филма,",
+        "проверка на надписите и",
+        "предоставяне само на одобреното от вас. Вашите акаунти и творчески решения остават ваши."
+      ],
+      "items": [
+        {
+          "title": "Frame · Проучване на кампания",
+          "body": "Прегледайте публични източници с Exa. Разделяйте фактите от догадките и потвърдете аудиторията и събитието преди планиране.",
+          "image": "/assets/studio-agents/cameras/frame.webp",
+          "alt": "Frame, специалист по кино камери",
+          "mascotEyes": {
+            "width": 1254,
+            "height": 1254,
+            "eyes": [
+              {
+                "x": 437.5,
+                "y": 780.5,
+                "rx": 42,
+                "ry": 48
+              },
+              {
+                "x": 687.5,
+                "y": 781,
+                "rx": 42,
+                "ry": 47.5
+              }
+            ]
+          }
+        },
+        {
+          "title": "Hue · Преглед на бранда",
+          "body": "Прегледайте публичен сайт или Instagram с текущия бранд. Проверете предполагаемите цветове и одобрете правата за изходните материали.",
+          "image": "/assets/studio-agents/cameras/hue.webp",
+          "alt": "Hue, специалист по кино камери",
+          "mascotEyes": {
+            "width": 1254,
+            "height": 1254,
+            "eyes": [
+              {
+                "x": 430.5,
+                "y": 811.5,
+                "rx": 48,
+                "ry": 52
+              },
+              {
+                "x": 680.5,
+                "y": 811.5,
+                "rx": 48,
+                "ry": 52
+              }
+            ]
+          }
+        },
+        {
+          "title": "Flick · Изображения по одобрен бриф",
+          "body": "Използвайте наличния процес в Higgsfield за кампанийни визии. Нужни са достъп до доставчик, кредити и одобрени права за източниците.",
+          "image": "/assets/studio-agents/cameras/flick.webp",
+          "alt": "Flick, специалист по кино камери",
+          "mascotEyes": {
+            "width": 1254,
+            "height": 1254,
+            "eyes": [
+              {
+                "x": 427,
+                "y": 795,
+                "rx": 43.5,
+                "ry": 47.5
+              },
+              {
+                "x": 663.5,
+                "y": 795,
+                "rx": 43,
+                "ry": 47.5
+              }
+            ]
+          }
+        },
+        {
+          "title": "Reel · Прегледан клип",
+          "body": "Налични видео процеси: реклама, трейлър или разяснение. Преглед на монтажа преди експорт; генерирането може да струва кредити.",
+          "image": "/assets/studio-agents/cameras/reel.webp",
+          "alt": "Reel, специалист по кино камери",
+          "mascotEyes": {
+            "width": 1254,
+            "height": 1254,
+            "eyes": [
+              {
+                "x": 458.5,
+                "y": 782,
+                "rx": 38,
+                "ry": 45.5
+              },
+              {
+                "x": 699,
+                "y": 782,
+                "rx": 38.5,
+                "ry": 45.5
+              }
+            ]
+          }
+        },
+        {
+          "title": "Echo · Надписи, проверени от човек",
+          "body": "Използвайте съществуващия процес за надписи върху разрешени кадри. Проверете текста и времето преди експортиране на версия за YouTube или други канали.",
+          "image": "/assets/studio-agents/cameras/echo.webp",
+          "alt": "Echo, специалист по кино камери",
+          "mascotEyes": {
+            "width": 1254,
+            "height": 1254,
+            "eyes": [
+              {
+                "x": 436,
+                "y": 778,
+                "rx": 43.5,
+                "ry": 47.5
+              },
+              {
+                "x": 695.5,
+                "y": 778,
+                "rx": 44,
+                "ry": 47.5
+              }
+            ]
+          }
+        },
+        {
+          "title": "Cue · Одобрено изпращане",
+          "body": "Подгответе публикуване в свързани Instagram, Facebook, TikTok или YouTube профили. Проверете датите с Google Calendar. Публикуването изисква изрично одобрение.",
+          "image": "/assets/studio-agents/cameras/cue.webp",
+          "alt": "Cue, специалист по кино камери",
+          "mascotEyes": {
+            "width": 1254,
+            "height": 1254,
+            "eyes": [
+              {
+                "x": 425,
+                "y": 797,
+                "rx": 45.5,
+                "ry": 51.5
+              },
+              {
+                "x": 698.5,
+                "y": 798,
+                "rx": 46,
+                "ry": 51.5
+              }
+            ]
+          }
+        }
+      ]
+    },
+    "howItWorks": {
+      "kicker": "Как помага екипът",
+      "heading": "От данни до одобрена доставка",
+      "agentsLabel": "Кампанен екип",
+      "applicationsLabel": "Доп. приложения/канали",
+      "teamPlacement": "steps",
+      "steps": [
+        {
+          "icon": "chat",
+          "title": "Frame · Проучване на кампания",
+          "body": "Прегледайте публични източници с Exa. Разделяйте фактите от догадките и потвърдете аудиторията и събитието преди планиране.",
+          "agents": [
+            {
+              "name": "Frame",
+              "image": "/assets/studio-agents/cameras/frame.webp",
+              "task": "Проучване на кампания",
+              "apps": [
+                {
+                  "name": "Exa",
+                  "image": "/assets/connector-apps/exa.svg"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "icon": "chat",
+          "title": "Hue · Преглед на бранда",
+          "body": "Прегледайте публичен сайт или Instagram с текущия бранд. Проверете предполагаемите цветове и одобрете правата за изходните материали.",
+          "agents": [
+            {
+              "name": "Hue",
+              "image": "/assets/studio-agents/cameras/hue.webp",
+              "task": "Преглед на бранда",
+              "apps": [
+                {
+                  "name": "Instagram",
+                  "image": "/assets/connector-apps/instagram.svg"
+                },
+                {
+                  "name": "Firecrawl",
+                  "image": "/assets/persona-integrations/firecrawl.png"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "icon": "chat",
+          "title": "Flick · Изображения по одобрен бриф",
+          "body": "Използвайте наличния процес в Higgsfield за кампанийни визии. Нужни са достъп до доставчик, кредити и одобрени права за източниците.",
+          "agents": [
+            {
+              "name": "Flick",
+              "image": "/assets/studio-agents/cameras/flick.webp",
+              "task": "Изображения по одобрен бриф",
+              "apps": [
+                {
+                  "name": "Higgsfield",
+                  "image": "/assets/connector-apps/higgsfield.png"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "icon": "chat",
+          "title": "Reel · Прегледан клип",
+          "body": "Налични видео процеси: реклама, трейлър или разяснение. Преглед на монтажа преди експорт; генерирането може да струва кредити.",
+          "agents": [
+            {
+              "name": "Reel",
+              "image": "/assets/studio-agents/cameras/reel.webp",
+              "task": "Прегледан филм",
+              "apps": [
+                {
+                  "name": "Higgsfield",
+                  "image": "/assets/connector-apps/higgsfield.png"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "icon": "chat",
+          "title": "Echo · Надписи, проверени от човек",
+          "body": "Използвайте съществуващия процес за надписи върху разрешени кадри. Проверете текста и времето преди експортиране на версия за YouTube или други канали.",
+          "agents": [
+            {
+              "name": "Echo",
+              "image": "/assets/studio-agents/cameras/echo.webp",
+              "task": "Надписи, проверени от човек",
+              "apps": [
+                {
+                  "name": "YouTube",
+                  "image": "/assets/domain-integrations/youtube.svg"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "icon": "chat",
+          "title": "Cue · Одобрено изпращане",
+          "body": "Подгответе публикуване в свързани Instagram, Facebook, TikTok или YouTube профили. Проверете датите с Google Calendar. Публикуването изисква изрично одобрение.",
+          "agents": [
+            {
+              "name": "Cue",
+              "image": "/assets/studio-agents/cameras/cue.webp",
+              "task": "Одобрено изпращане",
+              "apps": [
+                {
+                  "name": "Instagram",
+                  "image": "/assets/connector-apps/instagram.svg"
+                },
+                {
+                  "name": "Facebook",
+                  "image": "/assets/connector-apps/facebook.svg"
+                },
+                {
+                  "name": "TikTok",
+                  "image": "/assets/connector-apps/tiktok.png"
+                },
+                {
+                  "name": "YouTube",
+                  "image": "/assets/domain-integrations/youtube.svg"
+                },
+                {
+                  "name": "Google Calendar",
+                  "image": "/assets/domain-integrations/google-calendar.svg"
+                }
+              ]
+            }
+          ]
+        }
+      ]
     }
   },
   "translationIndex": [
@@ -4026,6 +4318,42 @@
         "landingPage",
         "roiCalculator",
         "currencyCopy",
+        "native"
+      ],
+      "sourceHash": "cd2604270cd9656f4abdccbee7bf11038b88a1ae5a8657f9933a807fdcdff8bf"
+    },
+    {
+      "path": [
+        "landingPage",
+        "roiCalculator",
+        "currencyCopy",
+        "loading"
+      ],
+      "sourceHash": "efc980d9dce429c644a6dce658df91cdacbff328ea38504d8ce80bfe9b76b32d"
+    },
+    {
+      "path": [
+        "landingPage",
+        "roiCalculator",
+        "currencyCopy",
+        "unavailable"
+      ],
+      "sourceHash": "b01a152edb76137a0a16fe29cc942fa282d98fbdc4123b830397f9fde7f85095"
+    },
+    {
+      "path": [
+        "landingPage",
+        "roiCalculator",
+        "currencyCopy",
+        "converted"
+      ],
+      "sourceHash": "450c38574200c1402496596e9f8177d31fd0e64cf58d9468c350eb3ba2c60d10"
+    },
+    {
+      "path": [
+        "landingPage",
+        "roiCalculator",
+        "currencyCopy",
         "basis"
       ],
       "sourceHash": "17cc8491fcdfe8ddd4f8dec6a3859229ecacffb562b383e1283f1c0be0019806"
@@ -4038,6 +4366,15 @@
         "breakdown"
       ],
       "sourceHash": "895373aa73d1d5e90f508f353e090c0f393107e6048b39988897eb9bfbbe1bb1"
+    },
+    {
+      "path": [
+        "landingPage",
+        "roiCalculator",
+        "costCopy",
+        "perUnit"
+      ],
+      "sourceHash": "33a7392ed7a854ce80cfe00cf67970a5e6cf1ee5b928d58568c72903f5def993"
     },
     {
       "path": [
@@ -6488,7 +6825,724 @@
         "ctaLabel"
       ],
       "sourceHash": "6e5fe4ca7c07142fa81eef400c342dea7f8ba0422aa331c3880e6604db8d52a7"
+    },
+    {
+      "path": [
+        "landingPage",
+        "platform",
+        "kicker"
+      ],
+      "sourceHash": "cbd547919d5e8194a7403e5e85591c9e15b9ebc76b8ab668012ebd1709a6d552"
+    },
+    {
+      "path": [
+        "landingPage",
+        "platform",
+        "heading"
+      ],
+      "sourceHash": "8deb12d9eeef3906d344827922c053396238cdada8b7e8fb9001ec74ef1f9a34"
+    },
+    {
+      "path": [
+        "landingPage",
+        "platform",
+        "body"
+      ],
+      "sourceHash": "d9e002cc9540fb4569165d43ea723e791646cfab03f3c9b04511c94c01e32420"
+    },
+    {
+      "path": [
+        "landingPage",
+        "platform",
+        "narrative",
+        0
+      ],
+      "sourceHash": "53f3bfab6bb2440072977914fd156c4643763bd16f4d3ac91ea2526ed05249ab"
+    },
+    {
+      "path": [
+        "landingPage",
+        "platform",
+        "narrative",
+        1
+      ],
+      "sourceHash": "f038b9153ecdee2067ff8c6a411032b22f1e0cb8c4b8bda8fb2b7c378555914a"
+    },
+    {
+      "path": [
+        "landingPage",
+        "platform",
+        "narrative",
+        2
+      ],
+      "sourceHash": "a91768f691b82d38a87c213766d4dc24b4f053896d3dd1891f45ffc15b28013f"
+    },
+    {
+      "path": [
+        "landingPage",
+        "platform",
+        "narrative",
+        3
+      ],
+      "sourceHash": "700cb0feebca2d72b836d348a9d166ec57cd3be7e395434d0b555d032fb50d6d"
+    },
+    {
+      "path": [
+        "landingPage",
+        "platform",
+        "narrative",
+        4
+      ],
+      "sourceHash": "4930ec39932b13bd085289f6a76cdbe3413be2ed3ca1d732910b7c3c027b4026"
+    },
+    {
+      "path": [
+        "landingPage",
+        "platform",
+        "narrative",
+        5
+      ],
+      "sourceHash": "b4798fcb36435385543c45512143fe97d30a42b429231e2f3717eb2eb0cf245e"
+    },
+    {
+      "path": [
+        "landingPage",
+        "platform",
+        "narrative",
+        6
+      ],
+      "sourceHash": "d2a220564a2e7e694170dede90db3ece11200ed0f8c055daf3a1bce4010792e2"
+    },
+    {
+      "path": [
+        "landingPage",
+        "platform",
+        "items",
+        0,
+        "title"
+      ],
+      "sourceHash": "5af3ffdbc30552d5c2bea6fcdcba3afc97e8f995341d27bf1a327e5cc0dd40a3"
+    },
+    {
+      "path": [
+        "landingPage",
+        "platform",
+        "items",
+        0,
+        "body"
+      ],
+      "sourceHash": "22bf629a2efe09c5add4fff8aa8462008675481363b24d489f106482a4d121ce"
+    },
+    {
+      "path": [
+        "landingPage",
+        "platform",
+        "items",
+        0,
+        "alt"
+      ],
+      "sourceHash": "46711c0793cb7359f335329ebe1c5d28fa54f11420dca7afef5b5816318728fa"
+    },
+    {
+      "path": [
+        "landingPage",
+        "platform",
+        "items",
+        1,
+        "title"
+      ],
+      "sourceHash": "429fb65aed74b9ec1cf6e9cb1b4a0bea05dbd9fc47806c3ff0838c60e9be28cd"
+    },
+    {
+      "path": [
+        "landingPage",
+        "platform",
+        "items",
+        1,
+        "body"
+      ],
+      "sourceHash": "ef7f97fa70276faf0763b26414b951bdd63616512075ba1f1805841559a1e2c5"
+    },
+    {
+      "path": [
+        "landingPage",
+        "platform",
+        "items",
+        1,
+        "alt"
+      ],
+      "sourceHash": "2f582b5c22adc38bc61deb4814d8673dd47baa090deeb370861aba1893da9db0"
+    },
+    {
+      "path": [
+        "landingPage",
+        "platform",
+        "items",
+        2,
+        "title"
+      ],
+      "sourceHash": "fe3ca134f9c000657a4fd5aa92faa4a1897798f17b3d88406f6094c9c0ad94ef"
+    },
+    {
+      "path": [
+        "landingPage",
+        "platform",
+        "items",
+        2,
+        "body"
+      ],
+      "sourceHash": "cc69db977a443747c14e6d7c10cc06c36f96a74e22af57cc608c785b6309e3d8"
+    },
+    {
+      "path": [
+        "landingPage",
+        "platform",
+        "items",
+        2,
+        "alt"
+      ],
+      "sourceHash": "70537c15f3496ebb512dd21d74d0611bc0862ac4cedf1352cc1a39d04eb9fa59"
+    },
+    {
+      "path": [
+        "landingPage",
+        "platform",
+        "items",
+        3,
+        "title"
+      ],
+      "sourceHash": "55f0c435e794b0f725b1d802fdceab9aab38734fd776668f67bdf30104c3de02"
+    },
+    {
+      "path": [
+        "landingPage",
+        "platform",
+        "items",
+        3,
+        "body"
+      ],
+      "sourceHash": "2152875194ddef6fa0107352f4790db7ebd30965ae44bfd30452103524d44879"
+    },
+    {
+      "path": [
+        "landingPage",
+        "platform",
+        "items",
+        3,
+        "alt"
+      ],
+      "sourceHash": "fb1425a8534dc24e6aad845a27b85020b346a8eeed6aaa246bcbf76d4ada5c40"
+    },
+    {
+      "path": [
+        "landingPage",
+        "platform",
+        "items",
+        4,
+        "title"
+      ],
+      "sourceHash": "68c18811ba7ed0193ea3f8e4a912809ab99ef7fe2599d66237bb3dac4c847f67"
+    },
+    {
+      "path": [
+        "landingPage",
+        "platform",
+        "items",
+        4,
+        "body"
+      ],
+      "sourceHash": "a81187ea7f6442952fe7756f95a3108ee49b09d950ae95ccf4c43d3ac01b582c"
+    },
+    {
+      "path": [
+        "landingPage",
+        "platform",
+        "items",
+        4,
+        "alt"
+      ],
+      "sourceHash": "ff638574e3aae5b26b26c74365c6602d08c24741b782d100197fb8d1b484c3e8"
+    },
+    {
+      "path": [
+        "landingPage",
+        "platform",
+        "items",
+        5,
+        "title"
+      ],
+      "sourceHash": "93e657567491b46c34bda4e2f0eb53a5848503fbe58d39372add7aad52419ce8"
+    },
+    {
+      "path": [
+        "landingPage",
+        "platform",
+        "items",
+        5,
+        "body"
+      ],
+      "sourceHash": "9cabdbe4f6f488fcbd045bcd6ef5f1a6f50b35afa8a6c25bbecc6e23916c0090"
+    },
+    {
+      "path": [
+        "landingPage",
+        "platform",
+        "items",
+        5,
+        "alt"
+      ],
+      "sourceHash": "28cf0a791fea3bc5005cd21ee97f49198997af2c759fad0aad1ed6031be4dce0"
+    },
+    {
+      "path": [
+        "landingPage",
+        "howItWorks",
+        "kicker"
+      ],
+      "sourceHash": "383365fe9da51d0df0abc0404522c01b93f912cfcd1451bd2961552b84263b49"
+    },
+    {
+      "path": [
+        "landingPage",
+        "howItWorks",
+        "heading"
+      ],
+      "sourceHash": "a61bf43af4bcbcefc7131663316867430b0cc78b431173ef6a81dd5cb0a64ead"
+    },
+    {
+      "path": [
+        "landingPage",
+        "howItWorks",
+        "agentsLabel"
+      ],
+      "sourceHash": "24443018c056c722c31b82956fd30bb873c069e6d9c0b0287d5d3ae1c7102223"
+    },
+    {
+      "path": [
+        "landingPage",
+        "howItWorks",
+        "applicationsLabel"
+      ],
+      "sourceHash": "019722dafb1329b699734d86fa0fff4e02d8ee6d267e237af5a857fc29a61c13"
+    },
+    {
+      "path": [
+        "landingPage",
+        "howItWorks",
+        "steps",
+        0,
+        "title"
+      ],
+      "sourceHash": "5af3ffdbc30552d5c2bea6fcdcba3afc97e8f995341d27bf1a327e5cc0dd40a3"
+    },
+    {
+      "path": [
+        "landingPage",
+        "howItWorks",
+        "steps",
+        0,
+        "body"
+      ],
+      "sourceHash": "22bf629a2efe09c5add4fff8aa8462008675481363b24d489f106482a4d121ce"
+    },
+    {
+      "path": [
+        "landingPage",
+        "howItWorks",
+        "steps",
+        0,
+        "agents",
+        0,
+        "name"
+      ],
+      "sourceHash": "d0b50e064a4f8d9438c977e05a087f07815802c0055005c7f913181729464607"
+    },
+    {
+      "path": [
+        "landingPage",
+        "howItWorks",
+        "steps",
+        0,
+        "agents",
+        0,
+        "task"
+      ],
+      "sourceHash": "92384f7f8da27503137e624b950374f7e78d8a246806c21130dbdf3dea243a00"
+    },
+    {
+      "path": [
+        "landingPage",
+        "howItWorks",
+        "steps",
+        0,
+        "agents",
+        0,
+        "apps",
+        0,
+        "name"
+      ],
+      "sourceHash": "9e2fea6e3b9a5ac5c5e7a6403550f3bcbb9fe336c1aa5147ec7877dcc2d40e35"
+    },
+    {
+      "path": [
+        "landingPage",
+        "howItWorks",
+        "steps",
+        1,
+        "title"
+      ],
+      "sourceHash": "429fb65aed74b9ec1cf6e9cb1b4a0bea05dbd9fc47806c3ff0838c60e9be28cd"
+    },
+    {
+      "path": [
+        "landingPage",
+        "howItWorks",
+        "steps",
+        1,
+        "body"
+      ],
+      "sourceHash": "ef7f97fa70276faf0763b26414b951bdd63616512075ba1f1805841559a1e2c5"
+    },
+    {
+      "path": [
+        "landingPage",
+        "howItWorks",
+        "steps",
+        1,
+        "agents",
+        0,
+        "name"
+      ],
+      "sourceHash": "4d7056f0e9bef4870b289d7b77634cead0e646a63708a1eb500c6eab11c1328e"
+    },
+    {
+      "path": [
+        "landingPage",
+        "howItWorks",
+        "steps",
+        1,
+        "agents",
+        0,
+        "task"
+      ],
+      "sourceHash": "043c7fca093a1ac30632eb2db987928db64eef490664d5983389907a067e0f12"
+    },
+    {
+      "path": [
+        "landingPage",
+        "howItWorks",
+        "steps",
+        1,
+        "agents",
+        0,
+        "apps",
+        0,
+        "name"
+      ],
+      "sourceHash": "bad57ef7837c8e6bf99c2a5935cc9d6fe5324a53d88744ad5551db0e46b03cd6"
+    },
+    {
+      "path": [
+        "landingPage",
+        "howItWorks",
+        "steps",
+        1,
+        "agents",
+        0,
+        "apps",
+        1,
+        "name"
+      ],
+      "sourceHash": "181e35a935b7bc00474019b2aef4c298bde987509548859038a974b785851640"
+    },
+    {
+      "path": [
+        "landingPage",
+        "howItWorks",
+        "steps",
+        2,
+        "title"
+      ],
+      "sourceHash": "fe3ca134f9c000657a4fd5aa92faa4a1897798f17b3d88406f6094c9c0ad94ef"
+    },
+    {
+      "path": [
+        "landingPage",
+        "howItWorks",
+        "steps",
+        2,
+        "body"
+      ],
+      "sourceHash": "cc69db977a443747c14e6d7c10cc06c36f96a74e22af57cc608c785b6309e3d8"
+    },
+    {
+      "path": [
+        "landingPage",
+        "howItWorks",
+        "steps",
+        2,
+        "agents",
+        0,
+        "name"
+      ],
+      "sourceHash": "4c1ba20b7e02b8fab75385943780a6a1d50c7b2a1c95843bf6f8a601629f3360"
+    },
+    {
+      "path": [
+        "landingPage",
+        "howItWorks",
+        "steps",
+        2,
+        "agents",
+        0,
+        "task"
+      ],
+      "sourceHash": "130644caa5044f4828e63df465f53c0abe59585b2aea36a5972cfc9b538aac28"
+    },
+    {
+      "path": [
+        "landingPage",
+        "howItWorks",
+        "steps",
+        2,
+        "agents",
+        0,
+        "apps",
+        0,
+        "name"
+      ],
+      "sourceHash": "5765ac355fcdf239243d505619361be935abb3bf0f2f989f970a64bf2f094e9e"
+    },
+    {
+      "path": [
+        "landingPage",
+        "howItWorks",
+        "steps",
+        3,
+        "title"
+      ],
+      "sourceHash": "55f0c435e794b0f725b1d802fdceab9aab38734fd776668f67bdf30104c3de02"
+    },
+    {
+      "path": [
+        "landingPage",
+        "howItWorks",
+        "steps",
+        3,
+        "body"
+      ],
+      "sourceHash": "2152875194ddef6fa0107352f4790db7ebd30965ae44bfd30452103524d44879"
+    },
+    {
+      "path": [
+        "landingPage",
+        "howItWorks",
+        "steps",
+        3,
+        "agents",
+        0,
+        "name"
+      ],
+      "sourceHash": "9cb145e886b53e1a6ad28b1a7da804523e6a389a364669bc5bd51c10789b7fad"
+    },
+    {
+      "path": [
+        "landingPage",
+        "howItWorks",
+        "steps",
+        3,
+        "agents",
+        0,
+        "task"
+      ],
+      "sourceHash": "2e3f0f4207c4084580942088c1f6e8b148b401c0ea323b81e4d8af06e1c34ac1"
+    },
+    {
+      "path": [
+        "landingPage",
+        "howItWorks",
+        "steps",
+        3,
+        "agents",
+        0,
+        "apps",
+        0,
+        "name"
+      ],
+      "sourceHash": "5765ac355fcdf239243d505619361be935abb3bf0f2f989f970a64bf2f094e9e"
+    },
+    {
+      "path": [
+        "landingPage",
+        "howItWorks",
+        "steps",
+        4,
+        "title"
+      ],
+      "sourceHash": "68c18811ba7ed0193ea3f8e4a912809ab99ef7fe2599d66237bb3dac4c847f67"
+    },
+    {
+      "path": [
+        "landingPage",
+        "howItWorks",
+        "steps",
+        4,
+        "body"
+      ],
+      "sourceHash": "a81187ea7f6442952fe7756f95a3108ee49b09d950ae95ccf4c43d3ac01b582c"
+    },
+    {
+      "path": [
+        "landingPage",
+        "howItWorks",
+        "steps",
+        4,
+        "agents",
+        0,
+        "name"
+      ],
+      "sourceHash": "8335e4c92c40556ab31f1bc57faab0a2563d89f720a8e6740fee674ea79df3c9"
+    },
+    {
+      "path": [
+        "landingPage",
+        "howItWorks",
+        "steps",
+        4,
+        "agents",
+        0,
+        "task"
+      ],
+      "sourceHash": "3153febd35fc60a45254f84df1b537e3aed4f40e81e9f7f592f4a4e55e757476"
+    },
+    {
+      "path": [
+        "landingPage",
+        "howItWorks",
+        "steps",
+        4,
+        "agents",
+        0,
+        "apps",
+        0,
+        "name"
+      ],
+      "sourceHash": "fb7accfff8c6f8ea9b03c91ee5576d0d08080e9ba35918d801aaeb6020dbc88c"
+    },
+    {
+      "path": [
+        "landingPage",
+        "howItWorks",
+        "steps",
+        5,
+        "title"
+      ],
+      "sourceHash": "93e657567491b46c34bda4e2f0eb53a5848503fbe58d39372add7aad52419ce8"
+    },
+    {
+      "path": [
+        "landingPage",
+        "howItWorks",
+        "steps",
+        5,
+        "body"
+      ],
+      "sourceHash": "9cabdbe4f6f488fcbd045bcd6ef5f1a6f50b35afa8a6c25bbecc6e23916c0090"
+    },
+    {
+      "path": [
+        "landingPage",
+        "howItWorks",
+        "steps",
+        5,
+        "agents",
+        0,
+        "name"
+      ],
+      "sourceHash": "49776ed97313751b81739326e324405274b0d640b8c04ec25dc10cd8c9fe91b7"
+    },
+    {
+      "path": [
+        "landingPage",
+        "howItWorks",
+        "steps",
+        5,
+        "agents",
+        0,
+        "task"
+      ],
+      "sourceHash": "85201f20d9385a19fa949a6eedfbef094819b576ab3b6b3114c3aa914a2a7583"
+    },
+    {
+      "path": [
+        "landingPage",
+        "howItWorks",
+        "steps",
+        5,
+        "agents",
+        0,
+        "apps",
+        0,
+        "name"
+      ],
+      "sourceHash": "bad57ef7837c8e6bf99c2a5935cc9d6fe5324a53d88744ad5551db0e46b03cd6"
+    },
+    {
+      "path": [
+        "landingPage",
+        "howItWorks",
+        "steps",
+        5,
+        "agents",
+        0,
+        "apps",
+        1,
+        "name"
+      ],
+      "sourceHash": "d41f5b4977ee05c6b61b3b5f054784628f5cd1cbe06a82a5484d1e6de6eefe85"
+    },
+    {
+      "path": [
+        "landingPage",
+        "howItWorks",
+        "steps",
+        5,
+        "agents",
+        0,
+        "apps",
+        2,
+        "name"
+      ],
+      "sourceHash": "1bb6fcfbf1368a7b27a6db04802e2756a9e209eb24f189c3e35be8542f439a2c"
+    },
+    {
+      "path": [
+        "landingPage",
+        "howItWorks",
+        "steps",
+        5,
+        "agents",
+        0,
+        "apps",
+        3,
+        "name"
+      ],
+      "sourceHash": "fb7accfff8c6f8ea9b03c91ee5576d0d08080e9ba35918d801aaeb6020dbc88c"
+    },
+    {
+      "path": [
+        "landingPage",
+        "howItWorks",
+        "steps",
+        5,
+        "agents",
+        0,
+        "apps",
+        4,
+        "name"
+      ],
+      "sourceHash": "b074310e911fb15960b2f2596400df34e3a5724811e6d316f1aeb110cf5aac1c"
     }
   ],
-  "generatedAt": "2026-10-13T14:19:35.426Z"
+  "generatedAt": "2026-12-11T16:31:46.805Z"
 }

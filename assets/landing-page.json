@@ -56,7 +56,7 @@
     },
     "header": {
       "brandMark": "image",
-      "logoImageUrl": "https://raw.githubusercontent.com/vipin-go/archer-landing-page/main/assets/media/favicon.svg",
+      "logoImageUrl": "https://raw.githubusercontent.com/vipin-go/archer-landing-page/main/assets/media/archer-logo-a-v1.png",
       "navItems": [],
       "ctaLabel": "Meet Archer"
     },
@@ -1122,6 +1122,303 @@
         ]
       }
     },
+    "platform": {
+      "kicker": "The camera crew",
+      "heading": "Small specialists. One coherent campaign.",
+      "body": "Six camera companions explain each handoff. You choose the tools, approve the creative and decide when anything is published.",
+      "narrative": [
+        "A considered campaign starts with",
+        " checking public evidence,",
+        " reviewing your brand,",
+        " creating approved images,",
+        " shaping the film,",
+        " checking the captions, and",
+        " delivering only what you approve. Your accounts and creative decisions stay yours."
+      ],
+      "items": [
+        {
+          "title": "Frame · Public campaign research",
+          "body": "Review public sources with Exa. Keep evidence separate from guesses; confirm the audience and event before planning.",
+          "image": "/assets/studio-agents/cameras/frame.webp",
+          "alt": "Frame, a frame cinema camera specialist",
+          "mascotEyes": {
+            "width": 1254,
+            "height": 1254,
+            "eyes": [
+              {
+                "x": 437.5,
+                "y": 780.5,
+                "rx": 42,
+                "ry": 48
+              },
+              {
+                "x": 687.5,
+                "y": 781,
+                "rx": 42,
+                "ry": 47.5
+              }
+            ]
+          }
+        },
+        {
+          "title": "Hue · Brand identity to review",
+          "body": "Read a public website or Instagram with the existing brand journey. Review inferred colors and approve rights to source assets.",
+          "image": "/assets/studio-agents/cameras/hue.webp",
+          "alt": "Hue, a hue cinema camera specialist",
+          "mascotEyes": {
+            "width": 1254,
+            "height": 1254,
+            "eyes": [
+              {
+                "x": 430.5,
+                "y": 811.5,
+                "rx": 48,
+                "ry": 52
+              },
+              {
+                "x": 680.5,
+                "y": 811.5,
+                "rx": 48,
+                "ry": 52
+              }
+            ]
+          }
+        },
+        {
+          "title": "Flick · Images from an approved brief",
+          "body": "Use the existing Higgsfield path for campaign images. A connected provider, credits and approved source rights are required.",
+          "image": "/assets/studio-agents/cameras/flick.webp",
+          "alt": "Flick, a flick cinema camera specialist",
+          "mascotEyes": {
+            "width": 1254,
+            "height": 1254,
+            "eyes": [
+              {
+                "x": 427,
+                "y": 795,
+                "rx": 43.5,
+                "ry": 47.5
+              },
+              {
+                "x": 663.5,
+                "y": 795,
+                "rx": 43,
+                "ry": 47.5
+              }
+            ]
+          }
+        },
+        {
+          "title": "Reel · A reviewed cinematic cut",
+          "body": "Prepare an ad, trailer or explainer through the existing video workflows. Review the cut before export; generation can cost credits.",
+          "image": "/assets/studio-agents/cameras/reel.webp",
+          "alt": "Reel, a reel cinema camera specialist",
+          "mascotEyes": {
+            "width": 1254,
+            "height": 1254,
+            "eyes": [
+              {
+                "x": 458.5,
+                "y": 782,
+                "rx": 38,
+                "ry": 45.5
+              },
+              {
+                "x": 699,
+                "y": 782,
+                "rx": 38.5,
+                "ry": 45.5
+              }
+            ]
+          }
+        },
+        {
+          "title": "Echo · Captions checked by a person",
+          "body": "Use the existing caption workflow on authorized footage. Check wording and timing before exporting a version for YouTube or other channels.",
+          "image": "/assets/studio-agents/cameras/echo.webp",
+          "alt": "Echo, a echo cinema camera specialist",
+          "mascotEyes": {
+            "width": 1254,
+            "height": 1254,
+            "eyes": [
+              {
+                "x": 436,
+                "y": 778,
+                "rx": 43.5,
+                "ry": 47.5
+              },
+              {
+                "x": 695.5,
+                "y": 778,
+                "rx": 44,
+                "ry": 47.5
+              }
+            ]
+          }
+        },
+        {
+          "title": "Cue · Approved channel delivery",
+          "body": "Prepare delivery to connected Instagram, Facebook, TikTok or YouTube accounts. Review dates with Google Calendar. Publishing needs explicit approval.",
+          "image": "/assets/studio-agents/cameras/cue.webp",
+          "alt": "Cue, a cue cinema camera specialist",
+          "mascotEyes": {
+            "width": 1254,
+            "height": 1254,
+            "eyes": [
+              {
+                "x": 425,
+                "y": 797,
+                "rx": 45.5,
+                "ry": 51.5
+              },
+              {
+                "x": 698.5,
+                "y": 798,
+                "rx": 46,
+                "ry": 51.5
+              }
+            ]
+          }
+        }
+      ]
+    },
+    "howItWorks": {
+      "kicker": "How the crew helps",
+      "heading": "From evidence to approved delivery",
+      "agentsLabel": "Campaign specialists",
+      "applicationsLabel": "Optional tools and channels",
+      "teamPlacement": "steps",
+      "steps": [
+        {
+          "icon": "chat",
+          "title": "Frame · Public campaign research",
+          "body": "Review public sources with Exa. Keep evidence separate from guesses; confirm the audience and event before planning.",
+          "agents": [
+            {
+              "name": "Frame",
+              "image": "/assets/studio-agents/cameras/frame.webp",
+              "task": "Public campaign research",
+              "apps": [
+                {
+                  "name": "Exa",
+                  "image": "/assets/connector-apps/exa.svg"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "icon": "chat",
+          "title": "Hue · Brand identity to review",
+          "body": "Read a public website or Instagram with the existing brand journey. Review inferred colors and approve rights to source assets.",
+          "agents": [
+            {
+              "name": "Hue",
+              "image": "/assets/studio-agents/cameras/hue.webp",
+              "task": "Brand identity to review",
+              "apps": [
+                {
+                  "name": "Instagram",
+                  "image": "/assets/connector-apps/instagram.svg"
+                },
+                {
+                  "name": "Firecrawl",
+                  "image": "/assets/persona-integrations/firecrawl.png"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "icon": "chat",
+          "title": "Flick · Images from an approved brief",
+          "body": "Use the existing Higgsfield path for campaign images. A connected provider, credits and approved source rights are required.",
+          "agents": [
+            {
+              "name": "Flick",
+              "image": "/assets/studio-agents/cameras/flick.webp",
+              "task": "Images from an approved brief",
+              "apps": [
+                {
+                  "name": "Higgsfield",
+                  "image": "/assets/connector-apps/higgsfield.png"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "icon": "chat",
+          "title": "Reel · A reviewed cinematic cut",
+          "body": "Prepare an ad, trailer or explainer through the existing video workflows. Review the cut before export; generation can cost credits.",
+          "agents": [
+            {
+              "name": "Reel",
+              "image": "/assets/studio-agents/cameras/reel.webp",
+              "task": "A reviewed cinematic cut",
+              "apps": [
+                {
+                  "name": "Higgsfield",
+                  "image": "/assets/connector-apps/higgsfield.png"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "icon": "chat",
+          "title": "Echo · Captions checked by a person",
+          "body": "Use the existing caption workflow on authorized footage. Check wording and timing before exporting a version for YouTube or other channels.",
+          "agents": [
+            {
+              "name": "Echo",
+              "image": "/assets/studio-agents/cameras/echo.webp",
+              "task": "Captions checked by a person",
+              "apps": [
+                {
+                  "name": "YouTube",
+                  "image": "/assets/domain-integrations/youtube.svg"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "icon": "chat",
+          "title": "Cue · Approved channel delivery",
+          "body": "Prepare delivery to connected Instagram, Facebook, TikTok or YouTube accounts. Review dates with Google Calendar. Publishing needs explicit approval.",
+          "agents": [
+            {
+              "name": "Cue",
+              "image": "/assets/studio-agents/cameras/cue.webp",
+              "task": "Approved channel delivery",
+              "apps": [
+                {
+                  "name": "Instagram",
+                  "image": "/assets/connector-apps/instagram.svg"
+                },
+                {
+                  "name": "Facebook",
+                  "image": "/assets/connector-apps/facebook.svg"
+                },
+                {
+                  "name": "TikTok",
+                  "image": "/assets/connector-apps/tiktok.png"
+                },
+                {
+                  "name": "YouTube",
+                  "image": "/assets/domain-integrations/youtube.svg"
+                },
+                {
+                  "name": "Google Calendar",
+                  "image": "/assets/domain-integrations/google-calendar.svg"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
     "localization": {
       "translation": {
         "enabled": true,
@@ -1130,300 +1427,300 @@
         "autoDetectCountryLanguage": true,
         "generatedTranslations": [
           {
-            "language": "ar",
+            "language": "es",
             "regionKey": null,
-            "sourceRevision": "73b40d45887bbc018ad6a61bea0a0048af88ca7cacd88139e37bc138f0fc7382",
-            "assetPath": "assets/landing-page.ar.json",
+            "sourceRevision": "898544537c8ecfa0f43034a2fb6439c56cccfd1fbfad5ca7aa035a0a92cf26b2",
+            "assetPath": "assets/landing-page.es.json",
             "assetSchemaVersion": 2,
-            "generatedAt": "2026-10-13T14:19:35.426Z"
-          },
-          {
-            "language": "bg",
-            "regionKey": null,
-            "sourceRevision": "73b40d45887bbc018ad6a61bea0a0048af88ca7cacd88139e37bc138f0fc7382",
-            "assetPath": "assets/landing-page.bg.json",
-            "assetSchemaVersion": 2,
-            "generatedAt": "2026-10-13T14:19:35.426Z"
-          },
-          {
-            "language": "ca",
-            "regionKey": null,
-            "sourceRevision": "73b40d45887bbc018ad6a61bea0a0048af88ca7cacd88139e37bc138f0fc7382",
-            "assetPath": "assets/landing-page.ca.json",
-            "assetSchemaVersion": 2,
-            "generatedAt": "2026-10-13T14:19:35.426Z"
-          },
-          {
-            "language": "cs",
-            "regionKey": null,
-            "sourceRevision": "73b40d45887bbc018ad6a61bea0a0048af88ca7cacd88139e37bc138f0fc7382",
-            "assetPath": "assets/landing-page.cs.json",
-            "assetSchemaVersion": 2,
-            "generatedAt": "2026-10-13T14:19:35.426Z"
-          },
-          {
-            "language": "da",
-            "regionKey": null,
-            "sourceRevision": "73b40d45887bbc018ad6a61bea0a0048af88ca7cacd88139e37bc138f0fc7382",
-            "assetPath": "assets/landing-page.da.json",
-            "assetSchemaVersion": 2,
-            "generatedAt": "2026-10-13T14:19:35.426Z"
+            "generatedAt": "2026-12-11T16:31:46.805Z"
           },
           {
             "language": "de",
             "regionKey": null,
-            "sourceRevision": "73b40d45887bbc018ad6a61bea0a0048af88ca7cacd88139e37bc138f0fc7382",
+            "sourceRevision": "898544537c8ecfa0f43034a2fb6439c56cccfd1fbfad5ca7aa035a0a92cf26b2",
             "assetPath": "assets/landing-page.de.json",
             "assetSchemaVersion": 2,
-            "generatedAt": "2026-10-13T14:19:35.426Z"
-          },
-          {
-            "language": "el",
-            "regionKey": null,
-            "sourceRevision": "73b40d45887bbc018ad6a61bea0a0048af88ca7cacd88139e37bc138f0fc7382",
-            "assetPath": "assets/landing-page.el.json",
-            "assetSchemaVersion": 2,
-            "generatedAt": "2026-10-13T14:19:35.426Z"
-          },
-          {
-            "language": "es",
-            "regionKey": null,
-            "sourceRevision": "73b40d45887bbc018ad6a61bea0a0048af88ca7cacd88139e37bc138f0fc7382",
-            "assetPath": "assets/landing-page.es.json",
-            "assetSchemaVersion": 2,
-            "generatedAt": "2026-10-13T14:19:35.426Z"
-          },
-          {
-            "language": "et",
-            "regionKey": null,
-            "sourceRevision": "73b40d45887bbc018ad6a61bea0a0048af88ca7cacd88139e37bc138f0fc7382",
-            "assetPath": "assets/landing-page.et.json",
-            "assetSchemaVersion": 2,
-            "generatedAt": "2026-10-13T14:19:35.426Z"
-          },
-          {
-            "language": "fa",
-            "regionKey": null,
-            "sourceRevision": "73b40d45887bbc018ad6a61bea0a0048af88ca7cacd88139e37bc138f0fc7382",
-            "assetPath": "assets/landing-page.fa.json",
-            "assetSchemaVersion": 2,
-            "generatedAt": "2026-10-13T14:19:35.426Z"
-          },
-          {
-            "language": "fi",
-            "regionKey": null,
-            "sourceRevision": "73b40d45887bbc018ad6a61bea0a0048af88ca7cacd88139e37bc138f0fc7382",
-            "assetPath": "assets/landing-page.fi.json",
-            "assetSchemaVersion": 2,
-            "generatedAt": "2026-10-13T14:19:35.426Z"
-          },
-          {
-            "language": "fr",
-            "regionKey": null,
-            "sourceRevision": "73b40d45887bbc018ad6a61bea0a0048af88ca7cacd88139e37bc138f0fc7382",
-            "assetPath": "assets/landing-page.fr.json",
-            "assetSchemaVersion": 2,
-            "generatedAt": "2026-10-13T14:19:35.426Z"
-          },
-          {
-            "language": "he",
-            "regionKey": null,
-            "sourceRevision": "73b40d45887bbc018ad6a61bea0a0048af88ca7cacd88139e37bc138f0fc7382",
-            "assetPath": "assets/landing-page.he.json",
-            "assetSchemaVersion": 2,
-            "generatedAt": "2026-10-13T14:19:35.426Z"
-          },
-          {
-            "language": "hr",
-            "regionKey": null,
-            "sourceRevision": "73b40d45887bbc018ad6a61bea0a0048af88ca7cacd88139e37bc138f0fc7382",
-            "assetPath": "assets/landing-page.hr.json",
-            "assetSchemaVersion": 2,
-            "generatedAt": "2026-10-13T14:19:35.426Z"
-          },
-          {
-            "language": "hu",
-            "regionKey": null,
-            "sourceRevision": "73b40d45887bbc018ad6a61bea0a0048af88ca7cacd88139e37bc138f0fc7382",
-            "assetPath": "assets/landing-page.hu.json",
-            "assetSchemaVersion": 2,
-            "generatedAt": "2026-10-13T14:19:35.426Z"
-          },
-          {
-            "language": "id",
-            "regionKey": null,
-            "sourceRevision": "73b40d45887bbc018ad6a61bea0a0048af88ca7cacd88139e37bc138f0fc7382",
-            "assetPath": "assets/landing-page.id.json",
-            "assetSchemaVersion": 2,
-            "generatedAt": "2026-10-13T14:19:35.426Z"
-          },
-          {
-            "language": "it",
-            "regionKey": null,
-            "sourceRevision": "73b40d45887bbc018ad6a61bea0a0048af88ca7cacd88139e37bc138f0fc7382",
-            "assetPath": "assets/landing-page.it.json",
-            "assetSchemaVersion": 2,
-            "generatedAt": "2026-10-13T14:19:35.426Z"
+            "generatedAt": "2026-12-11T16:31:46.805Z"
           },
           {
             "language": "ja",
             "regionKey": null,
-            "sourceRevision": "73b40d45887bbc018ad6a61bea0a0048af88ca7cacd88139e37bc138f0fc7382",
+            "sourceRevision": "898544537c8ecfa0f43034a2fb6439c56cccfd1fbfad5ca7aa035a0a92cf26b2",
             "assetPath": "assets/landing-page.ja.json",
             "assetSchemaVersion": 2,
-            "generatedAt": "2026-10-13T14:19:35.426Z"
+            "generatedAt": "2026-12-11T16:31:46.805Z"
           },
           {
-            "language": "ko",
+            "language": "fr",
             "regionKey": null,
-            "sourceRevision": "73b40d45887bbc018ad6a61bea0a0048af88ca7cacd88139e37bc138f0fc7382",
-            "assetPath": "assets/landing-page.ko.json",
+            "sourceRevision": "898544537c8ecfa0f43034a2fb6439c56cccfd1fbfad5ca7aa035a0a92cf26b2",
+            "assetPath": "assets/landing-page.fr.json",
             "assetSchemaVersion": 2,
-            "generatedAt": "2026-10-13T14:19:35.426Z"
-          },
-          {
-            "language": "lt",
-            "regionKey": null,
-            "sourceRevision": "73b40d45887bbc018ad6a61bea0a0048af88ca7cacd88139e37bc138f0fc7382",
-            "assetPath": "assets/landing-page.lt.json",
-            "assetSchemaVersion": 2,
-            "generatedAt": "2026-10-13T14:19:35.426Z"
-          },
-          {
-            "language": "lv",
-            "regionKey": null,
-            "sourceRevision": "73b40d45887bbc018ad6a61bea0a0048af88ca7cacd88139e37bc138f0fc7382",
-            "assetPath": "assets/landing-page.lv.json",
-            "assetSchemaVersion": 2,
-            "generatedAt": "2026-10-13T14:19:35.426Z"
-          },
-          {
-            "language": "nb",
-            "regionKey": null,
-            "sourceRevision": "73b40d45887bbc018ad6a61bea0a0048af88ca7cacd88139e37bc138f0fc7382",
-            "assetPath": "assets/landing-page.nb.json",
-            "assetSchemaVersion": 2,
-            "generatedAt": "2026-10-13T14:19:35.426Z"
-          },
-          {
-            "language": "nl",
-            "regionKey": null,
-            "sourceRevision": "73b40d45887bbc018ad6a61bea0a0048af88ca7cacd88139e37bc138f0fc7382",
-            "assetPath": "assets/landing-page.nl.json",
-            "assetSchemaVersion": 2,
-            "generatedAt": "2026-10-13T14:19:35.426Z"
-          },
-          {
-            "language": "no",
-            "regionKey": null,
-            "sourceRevision": "73b40d45887bbc018ad6a61bea0a0048af88ca7cacd88139e37bc138f0fc7382",
-            "assetPath": "assets/landing-page.no.json",
-            "assetSchemaVersion": 2,
-            "generatedAt": "2026-10-13T14:19:35.426Z"
-          },
-          {
-            "language": "pl",
-            "regionKey": null,
-            "sourceRevision": "73b40d45887bbc018ad6a61bea0a0048af88ca7cacd88139e37bc138f0fc7382",
-            "assetPath": "assets/landing-page.pl.json",
-            "assetSchemaVersion": 2,
-            "generatedAt": "2026-10-13T14:19:35.426Z"
+            "generatedAt": "2026-12-11T16:31:46.805Z"
           },
           {
             "language": "pt",
             "regionKey": null,
-            "sourceRevision": "73b40d45887bbc018ad6a61bea0a0048af88ca7cacd88139e37bc138f0fc7382",
+            "sourceRevision": "898544537c8ecfa0f43034a2fb6439c56cccfd1fbfad5ca7aa035a0a92cf26b2",
             "assetPath": "assets/landing-page.pt.json",
             "assetSchemaVersion": 2,
-            "generatedAt": "2026-10-13T14:19:35.426Z"
-          },
-          {
-            "language": "ro",
-            "regionKey": null,
-            "sourceRevision": "73b40d45887bbc018ad6a61bea0a0048af88ca7cacd88139e37bc138f0fc7382",
-            "assetPath": "assets/landing-page.ro.json",
-            "assetSchemaVersion": 2,
-            "generatedAt": "2026-10-13T14:19:35.426Z"
+            "generatedAt": "2026-12-11T16:31:46.805Z"
           },
           {
             "language": "ru",
             "regionKey": null,
-            "sourceRevision": "73b40d45887bbc018ad6a61bea0a0048af88ca7cacd88139e37bc138f0fc7382",
+            "sourceRevision": "898544537c8ecfa0f43034a2fb6439c56cccfd1fbfad5ca7aa035a0a92cf26b2",
             "assetPath": "assets/landing-page.ru.json",
             "assetSchemaVersion": 2,
-            "generatedAt": "2026-10-13T14:19:35.426Z"
+            "generatedAt": "2026-12-11T16:31:46.805Z"
           },
           {
-            "language": "sk",
+            "language": "it",
             "regionKey": null,
-            "sourceRevision": "73b40d45887bbc018ad6a61bea0a0048af88ca7cacd88139e37bc138f0fc7382",
-            "assetPath": "assets/landing-page.sk.json",
+            "sourceRevision": "898544537c8ecfa0f43034a2fb6439c56cccfd1fbfad5ca7aa035a0a92cf26b2",
+            "assetPath": "assets/landing-page.it.json",
             "assetSchemaVersion": 2,
-            "generatedAt": "2026-10-13T14:19:35.426Z"
+            "generatedAt": "2026-12-11T16:31:46.805Z"
           },
           {
-            "language": "sl",
+            "language": "nl",
             "regionKey": null,
-            "sourceRevision": "73b40d45887bbc018ad6a61bea0a0048af88ca7cacd88139e37bc138f0fc7382",
-            "assetPath": "assets/landing-page.sl.json",
+            "sourceRevision": "898544537c8ecfa0f43034a2fb6439c56cccfd1fbfad5ca7aa035a0a92cf26b2",
+            "assetPath": "assets/landing-page.nl.json",
             "assetSchemaVersion": 2,
-            "generatedAt": "2026-10-13T14:19:35.426Z"
+            "generatedAt": "2026-12-11T16:31:46.805Z"
           },
           {
-            "language": "sr",
+            "language": "pl",
             "regionKey": null,
-            "sourceRevision": "73b40d45887bbc018ad6a61bea0a0048af88ca7cacd88139e37bc138f0fc7382",
-            "assetPath": "assets/landing-page.sr.json",
+            "sourceRevision": "898544537c8ecfa0f43034a2fb6439c56cccfd1fbfad5ca7aa035a0a92cf26b2",
+            "assetPath": "assets/landing-page.pl.json",
             "assetSchemaVersion": 2,
-            "generatedAt": "2026-10-13T14:19:35.426Z"
-          },
-          {
-            "language": "sv",
-            "regionKey": null,
-            "sourceRevision": "73b40d45887bbc018ad6a61bea0a0048af88ca7cacd88139e37bc138f0fc7382",
-            "assetPath": "assets/landing-page.sv.json",
-            "assetSchemaVersion": 2,
-            "generatedAt": "2026-10-13T14:19:35.426Z"
-          },
-          {
-            "language": "th",
-            "regionKey": null,
-            "sourceRevision": "73b40d45887bbc018ad6a61bea0a0048af88ca7cacd88139e37bc138f0fc7382",
-            "assetPath": "assets/landing-page.th.json",
-            "assetSchemaVersion": 2,
-            "generatedAt": "2026-10-13T14:19:35.426Z"
+            "generatedAt": "2026-12-11T16:31:46.805Z"
           },
           {
             "language": "tr",
             "regionKey": null,
-            "sourceRevision": "73b40d45887bbc018ad6a61bea0a0048af88ca7cacd88139e37bc138f0fc7382",
+            "sourceRevision": "898544537c8ecfa0f43034a2fb6439c56cccfd1fbfad5ca7aa035a0a92cf26b2",
             "assetPath": "assets/landing-page.tr.json",
             "assetSchemaVersion": 2,
-            "generatedAt": "2026-10-13T14:19:35.426Z"
-          },
-          {
-            "language": "uk",
-            "regionKey": null,
-            "sourceRevision": "73b40d45887bbc018ad6a61bea0a0048af88ca7cacd88139e37bc138f0fc7382",
-            "assetPath": "assets/landing-page.uk.json",
-            "assetSchemaVersion": 2,
-            "generatedAt": "2026-10-13T14:19:35.426Z"
-          },
-          {
-            "language": "vi",
-            "regionKey": null,
-            "sourceRevision": "73b40d45887bbc018ad6a61bea0a0048af88ca7cacd88139e37bc138f0fc7382",
-            "assetPath": "assets/landing-page.vi.json",
-            "assetSchemaVersion": 2,
-            "generatedAt": "2026-10-13T14:19:35.426Z"
+            "generatedAt": "2026-12-11T16:31:46.805Z"
           },
           {
             "language": "zh",
             "regionKey": null,
-            "sourceRevision": "73b40d45887bbc018ad6a61bea0a0048af88ca7cacd88139e37bc138f0fc7382",
+            "sourceRevision": "898544537c8ecfa0f43034a2fb6439c56cccfd1fbfad5ca7aa035a0a92cf26b2",
             "assetPath": "assets/landing-page.zh.json",
             "assetSchemaVersion": 2,
-            "generatedAt": "2026-10-13T14:19:35.426Z"
+            "generatedAt": "2026-12-11T16:31:46.805Z"
+          },
+          {
+            "language": "fa",
+            "regionKey": null,
+            "sourceRevision": "898544537c8ecfa0f43034a2fb6439c56cccfd1fbfad5ca7aa035a0a92cf26b2",
+            "assetPath": "assets/landing-page.fa.json",
+            "assetSchemaVersion": 2,
+            "generatedAt": "2026-12-11T16:31:46.805Z"
+          },
+          {
+            "language": "vi",
+            "regionKey": null,
+            "sourceRevision": "898544537c8ecfa0f43034a2fb6439c56cccfd1fbfad5ca7aa035a0a92cf26b2",
+            "assetPath": "assets/landing-page.vi.json",
+            "assetSchemaVersion": 2,
+            "generatedAt": "2026-12-11T16:31:46.805Z"
+          },
+          {
+            "language": "cs",
+            "regionKey": null,
+            "sourceRevision": "898544537c8ecfa0f43034a2fb6439c56cccfd1fbfad5ca7aa035a0a92cf26b2",
+            "assetPath": "assets/landing-page.cs.json",
+            "assetSchemaVersion": 2,
+            "generatedAt": "2026-12-11T16:31:46.805Z"
+          },
+          {
+            "language": "id",
+            "regionKey": null,
+            "sourceRevision": "898544537c8ecfa0f43034a2fb6439c56cccfd1fbfad5ca7aa035a0a92cf26b2",
+            "assetPath": "assets/landing-page.id.json",
+            "assetSchemaVersion": 2,
+            "generatedAt": "2026-12-11T16:31:46.805Z"
+          },
+          {
+            "language": "ko",
+            "regionKey": null,
+            "sourceRevision": "898544537c8ecfa0f43034a2fb6439c56cccfd1fbfad5ca7aa035a0a92cf26b2",
+            "assetPath": "assets/landing-page.ko.json",
+            "assetSchemaVersion": 2,
+            "generatedAt": "2026-12-11T16:31:46.805Z"
+          },
+          {
+            "language": "uk",
+            "regionKey": null,
+            "sourceRevision": "898544537c8ecfa0f43034a2fb6439c56cccfd1fbfad5ca7aa035a0a92cf26b2",
+            "assetPath": "assets/landing-page.uk.json",
+            "assetSchemaVersion": 2,
+            "generatedAt": "2026-12-11T16:31:46.805Z"
+          },
+          {
+            "language": "hu",
+            "regionKey": null,
+            "sourceRevision": "898544537c8ecfa0f43034a2fb6439c56cccfd1fbfad5ca7aa035a0a92cf26b2",
+            "assetPath": "assets/landing-page.hu.json",
+            "assetSchemaVersion": 2,
+            "generatedAt": "2026-12-11T16:31:46.805Z"
+          },
+          {
+            "language": "ar",
+            "regionKey": null,
+            "sourceRevision": "898544537c8ecfa0f43034a2fb6439c56cccfd1fbfad5ca7aa035a0a92cf26b2",
+            "assetPath": "assets/landing-page.ar.json",
+            "assetSchemaVersion": 2,
+            "generatedAt": "2026-12-11T16:31:46.805Z"
+          },
+          {
+            "language": "sv",
+            "regionKey": null,
+            "sourceRevision": "898544537c8ecfa0f43034a2fb6439c56cccfd1fbfad5ca7aa035a0a92cf26b2",
+            "assetPath": "assets/landing-page.sv.json",
+            "assetSchemaVersion": 2,
+            "generatedAt": "2026-12-11T16:31:46.805Z"
+          },
+          {
+            "language": "ro",
+            "regionKey": null,
+            "sourceRevision": "898544537c8ecfa0f43034a2fb6439c56cccfd1fbfad5ca7aa035a0a92cf26b2",
+            "assetPath": "assets/landing-page.ro.json",
+            "assetSchemaVersion": 2,
+            "generatedAt": "2026-12-11T16:31:46.805Z"
+          },
+          {
+            "language": "el",
+            "regionKey": null,
+            "sourceRevision": "898544537c8ecfa0f43034a2fb6439c56cccfd1fbfad5ca7aa035a0a92cf26b2",
+            "assetPath": "assets/landing-page.el.json",
+            "assetSchemaVersion": 2,
+            "generatedAt": "2026-12-11T16:31:46.805Z"
+          },
+          {
+            "language": "da",
+            "regionKey": null,
+            "sourceRevision": "898544537c8ecfa0f43034a2fb6439c56cccfd1fbfad5ca7aa035a0a92cf26b2",
+            "assetPath": "assets/landing-page.da.json",
+            "assetSchemaVersion": 2,
+            "generatedAt": "2026-12-11T16:31:46.805Z"
+          },
+          {
+            "language": "fi",
+            "regionKey": null,
+            "sourceRevision": "898544537c8ecfa0f43034a2fb6439c56cccfd1fbfad5ca7aa035a0a92cf26b2",
+            "assetPath": "assets/landing-page.fi.json",
+            "assetSchemaVersion": 2,
+            "generatedAt": "2026-12-11T16:31:46.805Z"
+          },
+          {
+            "language": "he",
+            "regionKey": null,
+            "sourceRevision": "898544537c8ecfa0f43034a2fb6439c56cccfd1fbfad5ca7aa035a0a92cf26b2",
+            "assetPath": "assets/landing-page.he.json",
+            "assetSchemaVersion": 2,
+            "generatedAt": "2026-12-11T16:31:46.805Z"
+          },
+          {
+            "language": "sk",
+            "regionKey": null,
+            "sourceRevision": "898544537c8ecfa0f43034a2fb6439c56cccfd1fbfad5ca7aa035a0a92cf26b2",
+            "assetPath": "assets/landing-page.sk.json",
+            "assetSchemaVersion": 2,
+            "generatedAt": "2026-12-11T16:31:46.805Z"
+          },
+          {
+            "language": "th",
+            "regionKey": null,
+            "sourceRevision": "898544537c8ecfa0f43034a2fb6439c56cccfd1fbfad5ca7aa035a0a92cf26b2",
+            "assetPath": "assets/landing-page.th.json",
+            "assetSchemaVersion": 2,
+            "generatedAt": "2026-12-11T16:31:46.805Z"
+          },
+          {
+            "language": "bg",
+            "regionKey": null,
+            "sourceRevision": "898544537c8ecfa0f43034a2fb6439c56cccfd1fbfad5ca7aa035a0a92cf26b2",
+            "assetPath": "assets/landing-page.bg.json",
+            "assetSchemaVersion": 2,
+            "generatedAt": "2026-12-11T16:31:46.805Z"
+          },
+          {
+            "language": "hr",
+            "regionKey": null,
+            "sourceRevision": "898544537c8ecfa0f43034a2fb6439c56cccfd1fbfad5ca7aa035a0a92cf26b2",
+            "assetPath": "assets/landing-page.hr.json",
+            "assetSchemaVersion": 2,
+            "generatedAt": "2026-12-11T16:31:46.805Z"
+          },
+          {
+            "language": "nb",
+            "regionKey": null,
+            "sourceRevision": "898544537c8ecfa0f43034a2fb6439c56cccfd1fbfad5ca7aa035a0a92cf26b2",
+            "assetPath": "assets/landing-page.nb.json",
+            "assetSchemaVersion": 2,
+            "generatedAt": "2026-12-11T16:31:46.805Z"
+          },
+          {
+            "language": "lt",
+            "regionKey": null,
+            "sourceRevision": "898544537c8ecfa0f43034a2fb6439c56cccfd1fbfad5ca7aa035a0a92cf26b2",
+            "assetPath": "assets/landing-page.lt.json",
+            "assetSchemaVersion": 2,
+            "generatedAt": "2026-12-11T16:31:46.805Z"
+          },
+          {
+            "language": "sr",
+            "regionKey": null,
+            "sourceRevision": "898544537c8ecfa0f43034a2fb6439c56cccfd1fbfad5ca7aa035a0a92cf26b2",
+            "assetPath": "assets/landing-page.sr.json",
+            "assetSchemaVersion": 2,
+            "generatedAt": "2026-12-11T16:31:46.805Z"
+          },
+          {
+            "language": "sl",
+            "regionKey": null,
+            "sourceRevision": "898544537c8ecfa0f43034a2fb6439c56cccfd1fbfad5ca7aa035a0a92cf26b2",
+            "assetPath": "assets/landing-page.sl.json",
+            "assetSchemaVersion": 2,
+            "generatedAt": "2026-12-11T16:31:46.805Z"
+          },
+          {
+            "language": "ca",
+            "regionKey": null,
+            "sourceRevision": "898544537c8ecfa0f43034a2fb6439c56cccfd1fbfad5ca7aa035a0a92cf26b2",
+            "assetPath": "assets/landing-page.ca.json",
+            "assetSchemaVersion": 2,
+            "generatedAt": "2026-12-11T16:31:46.805Z"
+          },
+          {
+            "language": "et",
+            "regionKey": null,
+            "sourceRevision": "898544537c8ecfa0f43034a2fb6439c56cccfd1fbfad5ca7aa035a0a92cf26b2",
+            "assetPath": "assets/landing-page.et.json",
+            "assetSchemaVersion": 2,
+            "generatedAt": "2026-12-11T16:31:46.805Z"
+          },
+          {
+            "language": "no",
+            "regionKey": null,
+            "sourceRevision": "898544537c8ecfa0f43034a2fb6439c56cccfd1fbfad5ca7aa035a0a92cf26b2",
+            "assetPath": "assets/landing-page.no.json",
+            "assetSchemaVersion": 2,
+            "generatedAt": "2026-12-11T16:31:46.805Z"
+          },
+          {
+            "language": "lv",
+            "regionKey": null,
+            "sourceRevision": "898544537c8ecfa0f43034a2fb6439c56cccfd1fbfad5ca7aa035a0a92cf26b2",
+            "assetPath": "assets/landing-page.lv.json",
+            "assetSchemaVersion": 2,
+            "generatedAt": "2026-12-11T16:31:46.805Z"
           }
         ]
       },
