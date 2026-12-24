@@ -3,6 +3,12 @@
   "resourceKey": "landing_page.archer",
   "runtimeDataPolicy": "definitions_only",
   "landingPage": {
+    "app": {
+      "schemaVersion": 1,
+      "teamId": "landing-page",
+      "id": "app.landing-page",
+      "renderer": "cinematic-campaigns"
+    },
     "capabilityPreview": {
       "enabled": true,
       "commandId": "instagram-campaign",
