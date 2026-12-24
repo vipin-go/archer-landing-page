@@ -7,7 +7,22 @@
       "schemaVersion": 1,
       "teamId": "landing-page",
       "id": "app.landing-page",
-      "renderer": "cinematic-campaigns"
+      "renderer": "cinematic-campaigns",
+      "versions": [
+        {
+          "id": "home",
+          "label": "Home"
+        },
+        {
+          "id": "seasonal",
+          "label": "Seasonal pages",
+          "link": {
+            "param": "edition",
+            "value": "seasonal"
+          },
+          "app": "gabriel-seasonal"
+        }
+      ]
     },
     "capabilityPreview": {
       "enabled": true,
@@ -66,20 +81,20 @@
       "navItems": [],
       "ctaLabel": "Meet Archer"
     },
-    "badge": "AI event campaigns for restaurants",
-    "headline": "Your restaurant's website, turned into a campaign.",
-    "subheadline": "Share your restaurant's public website or Instagram. Archer reads your real brand identity, confirms the event, and generates three approved campaign images, ready to publish or schedule to Instagram after sign-in.",
+    "badge": "AI campaigns for restaurants, hotels, beauty, fashion and events",
+    "headline": "Your website or Instagram, turned into a campaign.",
+    "subheadline": "Share your public website or Instagram. Archer reads your real brand identity, confirms the occasion, and generates three approved campaign images, ready to publish or schedule to Instagram after sign-in.",
     "ctaLabel": "Book a four-week pilot",
     "secondaryCtaLabel": "See the workflow",
     "demoConversation": [
       {
         "role": "assistant",
-        "text": "Hi, I’m Archer, your restaurant campaign editor. What would you like to create?"
+        "text": "Hi, I’m Archer, your campaign editor. What would you like to create?"
       }
     ],
     "heroChat": {
       "statusLabel": "Instagram campaign preview available",
-      "inputPlaceholder": "Paste a public restaurant Instagram URL...",
+      "inputPlaceholder": "Paste a public Instagram URL...",
       "suggestedPrompts": [
         "Build a brand kit from Instagram",
         "Create three event campaign images",
@@ -125,20 +140,20 @@
         ],
         "loginLabel": "Log in",
         "pilotLabel": "Book a pilot",
-        "eyebrow": "AI event campaigns for restaurants",
+        "eyebrow": "AI campaigns for restaurants, hotels, beauty, fashion and events",
         "headingLines": [
-          "Your restaurant's website,",
+          "Your website or Instagram,",
           "turned into a campaign"
         ],
-        "mutedHeadingLine": "before your next event sells out.",
-        "body": "Share your restaurant's public website or Instagram. Archer reads your real brand identity, confirms the event, and generates three approved campaign images, ready to publish or schedule to Instagram after sign-in.",
+        "mutedHeadingLine": "for every season of your year.",
+        "body": "Share your public website or Instagram. Archer reads your real brand identity, confirms the occasion, and generates three approved campaign images, ready to publish or schedule to Instagram after sign-in.",
         "primaryCtaLabel": "Book a four-week pilot",
         "secondaryCtaLabel": "See the workflow",
         "instagramCampaign": {
           "enabled": true,
           "commandTrigger": "instagram-campaign",
-          "welcomeMessage": "Hi, I’m Archer, your restaurant campaign editor.",
-          "urlRequestMessage": "Share a public restaurant website, product page, or Instagram profile, post, carousel, or Reel to begin.",
+          "welcomeMessage": "Hi, I’m Archer, your campaign editor.",
+          "urlRequestMessage": "Share a public website, product page, or Instagram profile, post, carousel, or Reel to begin.",
           "urlPlaceholder": "Paste a public website or Instagram URL…",
           "analyzeLabel": "Build my brand kit",
           "analyzingLabel": "Reading public brand signals…",
@@ -147,7 +162,7 @@
           "observedLabel": "Observed",
           "inferredLabel": "Inferred",
           "instagramLabel": "Handle or domain",
-          "restaurantFallbackLabel": "Restaurant",
+          "restaurantFallbackLabel": "Brand",
           "brandPaletteLabel": "Five-color brand palette",
           "brandColorLabel": "Brand color",
           "neutralRecommendationLabel": "Neutral recommendation",
@@ -157,7 +172,7 @@
           "photographyFallback": "Use only the approved source photography.",
           "compositionFallback": "Preserve the composition of approved source assets.",
           "layoutFallback": "Use a restrained social-first layout.",
-          "toneFallback": "Use the restaurant’s approved event language.",
+          "toneFallback": "Use the brand’s approved event language.",
           "sourceManifestLabel": "Verified source assets",
           "approveBrandLabel": "Approve brand identity",
           "eventHeading": "Describe the event",
@@ -171,7 +186,7 @@
           "eventCtaLabel": "Call to action",
           "saveEventLabel": "Check event brief",
           "generateHeading": "Generate three real images",
-          "generateBody": "Two 4:5 feed images and one 9:16 Story, using only approved restaurant assets and abstract graphic treatments.",
+          "generateBody": "Two 4:5 feed images and one 9:16 Story, using only approved brand assets and abstract graphic treatments.",
           "confirmGenerateLabel": "Confirm and generate images",
           "generatingLabel": "Creating the three-image pack…",
           "imageReviewHeading": "Your campaign image pack",
@@ -180,7 +195,7 @@
             "heading": "Choose the images Archer may use",
             "permissionQuestion": "Do you have permission to use {accountName}’s images, or should I use a different public source you own or manage?",
             "changeAccountLabel": "Use a different source",
-            "body": "Review the source identity and public evidence below. A guide or agency is not automatically a restaurant, and a profile picture is not automatically a logo.",
+            "body": "Review the source identity and public evidence below. A guide or agency is not automatically the brand itself, and a profile picture is not automatically a logo.",
             "identityLabel": "Account or business name",
             "permissionLabel": "I have permission to use these selected images and any marks I selected for this campaign.",
             "selectionLabel": "Use this image",
@@ -231,7 +246,7 @@
         },
         "intake": {
           "eyebrow": "Campaign preview",
-          "title": "Start with the restaurant's public website or Instagram",
+          "title": "Start with your public website or Instagram",
           "body": "Archer reads accessible brand signals, labels observations and inferences, and turns an approved event brief into three downloadable images.",
           "uploadLabel": "Public website or Instagram URL",
           "uploadHint": "Website, product page, or Instagram profile, post, or Reel",
@@ -242,7 +257,7 @@
           "deadlineValue": "Two feed images + one Story",
           "platformLabel": "Then",
           "suggestions": [
-            "Paste restaurant website or Instagram",
+            "Paste a website or Instagram address",
             "Review the brand identity",
             "Describe the event"
           ]
@@ -256,11 +271,11 @@
           {
             "number": "01",
             "title": "Send",
-            "description": "Share the real phone footage your venue team already captured.",
+            "description": "Share the real phone footage your team already captured.",
             "visualKind": "send",
             "details": [
-              "Actual dishes, rooms, crowds, and events",
-              "One folder per venue or event",
+              "Actual dishes, rooms, looks, crowds, and events",
+              "One folder per place or event",
               "Deadline included at handoff"
             ]
           },
@@ -491,8 +506,8 @@
           },
           {
             "label": "Built for",
-            "title": "Multi-venue hospitality teams",
-            "body": "Agencies and groups already collecting real footage across restaurants, bars, lounges, and nightlife venues."
+            "title": "Teams with several places",
+            "body": "Agencies and groups already collecting real footage across restaurants, bars, hotels, salons, shops, and event venues."
           }
         ],
         "showSection": false
