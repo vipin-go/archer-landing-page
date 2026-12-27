@@ -2,7 +2,7 @@
   "schemaVersion": 2,
   "language": "hr",
   "regionKey": null,
-  "sourceRevision": "898544537c8ecfa0f43034a2fb6439c56cccfd1fbfad5ca7aa035a0a92cf26b2",
+  "sourceRevision": "2501f8102379465a3c640a6c77e5e55c39dd274edc9b3b6de24e1d729659b9b4",
   "landingPage": {
     "design": {
       "variant": "cinematic-campaigns",
@@ -647,7 +647,7 @@
     },
     "roiCalculator": {
       "methodologyVersion": 2,
-      "enabled": true,
+      "enabled": false,
       "kicker": "Business impact",
       "heading": "Cijene i ROI",
       "subheading": "Odaberite plan. Pogledajte prognozu.",
